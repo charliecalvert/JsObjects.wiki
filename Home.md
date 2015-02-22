@@ -1,4 +1,6 @@
-Welcome to the JsObjects wiki!
+# Welcome to the JsObjects wiki!
+
+## JavaScript
 
 - [Getting Started](GettingStarted)
 - [DataStructures](DataStructures)
