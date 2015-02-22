@@ -3,4 +3,5 @@
 ## JavaScript
 
 - [Getting Started](GettingStarted)
+- [Functions](JavaScriptFunctions)
 - [DataStructures](DataStructures)
